@@ -1,0 +1,515 @@
+
+/*#################### heading class#####################*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 62.5%;
+
+}
+.items .nav{
+    list-style: none;
+}
+a{
+    font-size: 1.6rem;
+    text-decoration: none;
+
+}
+p, li{
+      font-size: 1.6rem;
+      margin-bottom: 0.5em;
+      letter-spacing: 0.15em;
+    }
+
+
+header{
+  
+    height:95vh;
+    
+    background:url("../picture/slava-auchynnikau-MlTmHyIR1C0-unsplash.jpg");
+    background-position: center;
+    
+}
+.container{
+    max-width: 1000px;
+    width: 95%;
+    margin:0 auto;
+}
+.ahmad
+.nav a{
+    
+    color: antiquewhite;
+    padding: 1rem;
+    text-transform: uppercase;
+}
+.ahmad
+{  
+ 
+    padding: 1rem;
+
+}
+.ahmad .navbar{
+    float: left;
+    
+}
+.nav a:hover{
+    border-bottom: 1px solid white;
+}
+.ahmad .items .nav{
+    float: right;
+    margin-top: 1rem;
+}
+.items::after{
+    content: '';
+    display: block;
+    clear: both;
+}
+/*##################### lg md and samall #################*/
+.lg-heading{
+    font-size: 3.5rem;
+}
+.md-heading{
+    font-size: 2.2rem;
+}
+/*######################## font colors*/
+.grey{
+    color: rgb(41, 7, 7);
+
+}
+.bg-dark{
+ 
+    background: #363636;
+    color: #fff;
+}
+.black{
+    color: black;
+}
+.red{
+   
+    color: red;
+
+}
+.light{
+    color: rgb(255, 255, 255);
+}
+/* #################### header content ############## */
+.btn{
+    background-color: aliceblue;
+    display: inline-block;
+    padding: 0.5em 1.5em;
+    font-weight: 500;
+    margin: 0.5em 0; 
+}
+.header-content{
+    
+    
+    display: inline-block;
+}
+.heading1{
+    text-transform: uppercase;
+    font-weight: 300;
+}
+.header-content p{
+    text-transform:uppercase;
+}
+.header-content{
+    position: absolute;
+    text-align: center; 
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+   
+    
+}
+.header-content a{
+    border-radius: 50px;
+
+}
+/* ############# show case ################## */
+
+.showcase{
+    background: #ddd;
+    padding: 10rem 0rem;
+}
+.row{
+    height: 350px;
+    /* border: 2px solid rebeccapurple; */
+    background: #fff;
+}
+.row1 {
+    margin-bottom: 10rem;
+}
+.row1 .image, .row2 .text-box{
+    float: left;
+    width: 50%;
+    
+}
+.row .text-box{
+    padding: 3rem;
+}
+.row2 .image, .row1 .text-box{
+    float: right;
+    width: 50%;
+}
+.row .image{
+    /* border: 2px solid rgb(135, 153, 98); */
+    height: 100%;
+}
+
+.row .image img{
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.btnn{
+    border: 2px solid rgb(214, 94, 94);
+   border-radius: 1.5em;
+   color: rgb(228, 90, 90);
+}
+.btn:hover{
+    background-color: rgb(187, 162, 162);
+}
+.row{
+    box-shadow :0px 5px 20px 0px rgb(88, 85, 85);
+}
+/* ############# feature ################### */
+.features{
+    /* margin-bottom: 3rem;
+    margin-top: 3rem; */
+    padding:10rem 0;
+    /* border: 2px solid rebeccapurple; */
+
+}
+.box{
+    width: 33.333333%;
+    float: left;
+    /* border: 2px solid red; */
+    padding: 2rem;
+    text-align: center;
+
+}
+.rapper{
+    /* border: 2px solid rgb(89, 17, 160); */
+    box-shadow: 0px 2px 20px 0 rgba(41, 40, 40, 0.397);
+
+}
+.rapper::after{
+    content: '';
+    display: block;
+    clear: both;
+}
+.box1, .box3{
+    /* background-color: #3b3838; */
+    color: white;
+    background: rgb(2,0,36);
+background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+/* background: rgb(131,58,180);
+background: linear-gradient(90deg, rgba(131,58,180,1) 0%, rgba(253,92,29,1) 50%, rgba(252,176,69,1) 100%); */
+}
+.box2{
+    /* background-color: rgb(204, 55, 55); */
+    color: #fff;
+    /* background-color: rgb(63,94,251);
+    background: radial-gradient(circle, rgba(63,94,251,1) 0%, rgba(252,70,107,1) 100%);; */
+    background: rgb(131,58,180);
+background: linear-gradient(90deg, rgba(131,58,180,1) 0%, rgba(253,92,29,1) 50%, rgba(252,176,69,1) 100%);
+}
+.media-icons{
+    /* border: 2px solid black; */
+    padding:5rem 0;
+    text-align: center;
+    background: #363636;
+    color: #fff;
+}
+.media-icons .facebook{
+    padding: 30px;
+}
+.media-icons .instagram{
+    padding-left: 30px;
+}
+/* .form{
+    text-align: center;
+    background: rgb(173, 173, 204);
+} */
+/* .size{
+    height: 20%;
+} */
+/* ################### about html ###################### */
+.about{
+    padding-top: 4rem  ;
+    /* border-bottom: 3px solid red; */
+    display: inline block;
+}
+.heading{
+    border-bottom: 4px solid rgb(230, 19, 19);
+    /* display: inline-block; */
+}
+.aboutme .aboutus{
+    float: left;
+    width: 50%;
+    text-align: center;
+
+}
+.about .aboutu{
+    float:right;
+    width: 50%;
+    text-align: center;
+
+}
+.aboutme{
+    margin-top: 3%;
+    /* border: 2px solid black; */
+   
+}
+.aboutme::after{
+    content: '';
+    display:block ;
+    clear: both;
+}
+.aboutme .aboutus ul{
+    list-style: none;
+}
+.aboutme .aboutu ul{
+    list-style: none;
+}
+.aboutme li::before{
+    content: '\2713';
+    font-weight: bold;
+    color: rgb(211, 24, 24);
+    padding-right: 1rem;
+}
+.items-list .items{
+    float: left;
+    width: 25%;
+    text-align: center;
+    margin-top: 5%;
+
+}
+.items-list .items p{
+    font-weight: bold;
+    margin-top: 2rem;
+    text-transform: uppercase;
+
+}
+.items-list span{
+    color: rgb(214, 35, 35);
+    font-size: x-large;
+    font-weight: bold;
+
+}
+.cta-banner{
+    /* border: 2px solid black; */
+    margin-top:1.5rem ;
+    margin-bottom: 1.5rem;
+    padding-top: .5%;
+    padding-bottom: .5%;
+    background-color: red;
+}
+.cta-banner-right{
+    float:right;
+    padding-right: 3%;
+    text-transform: uppercase;
+    border: 1px solid white;
+    padding-left: 3%;
+    padding-top: 1.5%;
+    padding-bottom: 1.5%;
+    
+    margin-right: 1%;
+
+    
+}
+.cta-banner-left{
+    padding-top: 1.5%;
+    float: left;
+    color: #ddd;
+    padding-left: 1%;
+}
+.cta-banner::after{
+    content: '';
+    display: block;
+    clear: both;
+}
+.cta-btn{
+    color: #fff;
+}
+/* #################### contact page styling ################## */
+.form-rapper{
+    background-color: #ddd;
+}
+.contact-form{
+    padding: 5rem 0;
+    
+ }
+ .company-adress .adress-group{
+    max-width: 49%;
+   min-width:25%;
+
+ }
+
+
+.company-adress{
+
+      height:660px;
+      width: 49%;
+   
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      float: left;
+
+      background-color: #ffffff;
+}
+.form{
+ 
+    width: 49%;
+    
+    float: right;
+    background-color: #fff;
+}
+.contact-form::after{
+    content: '';
+    display: block;
+    clear: both;
+}
+.contact-form .company-adress i{
+    display: inline-block;
+    margin-right: 1rem;
+}
+
+.contact-form .company-adress h2{
+ display:inline-block ;
+}
+.contact-form .company-adress img{
+    width:100%;
+    
+   
+   max-height:60% ;
+    min-height:40%;
+    display: inline-block;
+     object-fit: cover;
+    object-position:bottom; 
+
+ 
+}
+form {
+    width: 49%;
+    height: 660px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  label {
+   
+    text-transform: uppercase;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+  }
+  
+  input[type="email"], input[type="text"], input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #818080;
+  }
+  
+  select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+  }
+  
+  input[type="radio"] {
+    margin-right: 10px;
+  }
+  
+  textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    resize: vertical;
+  }
+  
+  input[type="submit"] {
+    background-color: #04AA6D;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  input[type="submit"]:hover {
+    background-color: #45a049;
+  }
+  @media(max-width:500px){
+    html{
+        font-size: 50%;
+    }
+    .ahmad .navbar{
+        /* float: none; */
+        display:block;
+        width: 100%;
+        text-align:center;
+    }
+    .container .items li{
+        /* float: none; */
+        display:inline-block;
+        width: 100%;
+        text-align:center;
+    }
+    
+  }
+      @media(max-width:760px){
+        .header-content .heading1{
+            display: none;
+        }
+        .row{
+            height: auto;
+            width: 100%;
+        }
+        .row .image,
+        .row .text-box{
+            float: none;
+            width: 100%;
+            text-align: center;
+        }
+        .features .box{
+            float: none;
+            width: 100%;
+            text-align: center;
+            box-shadow: 5px 5px 10px rgba(102, 102, 102, 0.521);
+        }
+        .features .box2,
+        .features .box3{
+            margin-top: 3%;
+
+        }
+        .rapper{
+            box-shadow: none;
+        }
+        .cta-banner-left,
+        .cta-banner-right{
+            float: none;
+            width: 100%;
+            text-align: center;
+        }
+        .cta-banner-right{
+            width: 80%;
+            margin-left: 10%;
+        }
+        .form-rapper .company-adress,
+        .form-rapper .form{
+            float: none;
+            width: 100%;
+        }
+      }
+ 
